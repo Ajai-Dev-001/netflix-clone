@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.7);
+  z-index: 10;
+}
+
+.logo {
+  color: red;
+  font-size: 28px;
+}
+
+.btn {
+  background: red;
+  border: none;
+  padding: 8px 16px;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.2)),
+              url("https://i.imgur.com/e1hLQ2E.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-content h2 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.hero-btn {
+  background: red;
+  border: none;
+  padding: 12px 24px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Sections */
+.section {
+  padding: 40px;
+}
+
+.section h3 {
+  margin-bottom: 15px;
+}
+
+/* Movie Rows */
+.row {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+}
+
+.row::-webkit-scrollbar {
+  display: none;
+}
+
+.movie {
+  min-width: 160px;
+  height: 230px;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.movie img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.movie:hover {
+  transform: scale(1.12);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-content h2 {
+    font-size: 32px;
+  }
+  .hero-content p {
+    font-size: 16px;
+  }
+}
